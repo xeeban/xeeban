@@ -1,6 +1,6 @@
 # My Now Page
 
-(last updated: Nov. 30, 2026 | actively maintained)
+(last updated: Dec. 8, 2026 | actively maintained)
 
 ## 👋 Hi, I'm @xeeban (Nori Nishigaya)
 Welcome to my GitHub profile! It is also my current [Now Page](https://nownownow.com/about). Here, I keep my current work, interests, and inspirations up to date. If anything you read here resonates, feel free to reach out using any of the "How to Reach Me" methods listed below.
@@ -26,6 +26,7 @@ Currently based in Victoria, BC, Canada (Pacific Time; BC now stays on UTC-7 yea
 ## 🪏 What I am currently working on
 - **[Andamio](https://www.andamio.io/)** — Co-founder. V2 is live on mainnet; I steward the Admin Team: legal, finance, compliance and data protection (DPO), people and culture, IT, and governance.
 - **[ODIN](https://www.odin.eco/)** — Source. Weekly community meetings, Collaborative Sparks, and the Artizen Fund.
+- **[Artisanal projects](https://www.emergentinsights.io/projects)** — the projects I build to go deep on a topic, system, or model: tools, services, models, knowledge gardens, courses, and mini-books. The page lists what is live, in progress and planned.
 - **[Enneagram typing interview](https://enneagram.emergentinsights.io/)** — a service I built and launched on October 15, 2026: an AI-guided interview about real moments in your life, and a written report on what drives you, your gifts and blind spots, and what to work on. There is now also a [free Enneagram test](https://enneagram.emergentinsights.io/enneagram-test), a free email course, and a growing library on the types. Part of [Emergent Insights](https://www.emergentinsights.io/).
 - **[Emergent Insights](https://emergentinsights.substack.com/)** — my personal Substack, in my own voice. Most recently, *Introducing the Enneagram*. Behind it is a daily writing practice I've kept every day since early October.
 - **An Enneagram e-book** — *Nine Ways Home*, in progress.
