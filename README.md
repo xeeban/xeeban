@@ -34,6 +34,12 @@ Currently based in Victoria, BC, Canada (Pacific Time; BC now stays on UTC-7 yea
 - **[Zenwest Buddhist Society](https://zenwest.ca/)** — Chairman of the Board, focused on board governance for a volunteer-run sangha.
 - **Rebuilding my physical foundation** — working with health practitioners, kettlebells + walks. The body as the base everything else stands on.
 
+## 🤲 Organizations I support
+- **[ParTecK](https://humandatacommons.org/)** — a Victoria community for tech, ethics and consciousness. I am one of its co-stewards, and we meet about once a month to steward it.
+- **[ODIN](https://www.odin.eco/)** — the Open Decentralized Innovation Network. I am its Source.
+- **[Swarm](https://voltaireswarm.com/)** — my real introduction to the Cardano community and to decentralized governance. I met many good friends there who are still friends today. The Swarm Archive keeps [my profile](https://voltaireswarm.com/network/people/nori/).
+- **[Gimbalabs](https://www.gimbalabs.com/)** — a place like Swarm, more focused on Cardano developers. I made friends there who are still friends today, and many of the Andamio co-founders came from that space.
+
 ## 🗂️ Recent projects (on pause)
 - **[Murmurations](https://github.com/murmurations-ai/murmurations-harness)** — an open-source experiment in governance-based agent coordination: collectives of AI agents that self-govern via Sociocracy 3.0 to do real work, with a human at the center (the metaphor: power armor, not autonomous swarms). The harness is on GitHub.
 - **[Flyway](https://github.com/murmurations-ai/flyway)** — a small protocol for *cross*-murmuration coordination (verifiable identity + signed agreements + pluggable governance). v0.1 shipped for the [GimbaLabs](https://gimbalabs.com) "Piece of Pi" hackathon — two independent murmurations co-signing byte-identical agreements (SHA-256 matched) with no shared database and no trusted third party.
