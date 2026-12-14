@@ -20,7 +20,7 @@ These days I think of myself as a **"cybernetic farmer-monk"** — Zen practice,
 Currently based in Victoria, BC, Canada (Pacific Time; BC now stays on UTC-7 year-round)
 
 ## 💼 Work with me
-- **[Fractional Chief AI Officer](https://www.emergentinsights.io/work-with-me)** — part-time AI and technology leadership for small business founders and owners in Canada and the US, about 5–10 hours a week. Also available [in Japanese](https://www.emergentinsights.io/ja/work-with-me).
+- **[Fractional CTO and AI Leadership](https://www.emergentinsights.io/work-with-me)** — part-time technical leadership and AI consulting for small business founders and owners in Canada and the US, about 5–10 hours a week.
 - **Open to roles** in AI governance, privacy and data protection, or fractional technology leadership.
 
 ## 🪏 What I am currently working on
