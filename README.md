@@ -1,6 +1,6 @@
 # My Now Page
 
-(last updated: Dec. 8, 2026 | actively maintained)
+(last updated: Dec. 16, 2026 | actively maintained)
 
 ## 👋 Hi, I'm @xeeban (Nori Nishigaya)
 Welcome to my GitHub profile! It is also my current [Now Page](https://nownownow.com/about). Here, I keep my current work, interests, and inspirations up to date. If anything you read here resonates, feel free to reach out using any of the "How to Reach Me" methods listed below.
@@ -53,7 +53,6 @@ Currently based in Victoria, BC, Canada (Pacific Time; BC now stays on UTC-7 yea
 - **Compound / agentic engineering** — closing the loop. I call my version **ODARE** (Observe → Decide → Act → Record → Evaluate), and I'm mapping a "five levels of AI engineering maturity" spiral.
 - **Claude Code** — Anthropic's CLI tool for AI-assisted development. I use it as my daily operating system — morning rituals, task management, Obsidian vault integration, meeting transcription, code reviews, and more.
 - **Decentralized & off-grid communications** — resilient, self-sovereign messaging that doesn't depend on cell towers, ISPs, or the internet at all: [MeshCore](https://meshcore.io/) and LoRa mesh (I'm running a repeater), Mark Qvist's cryptography-first [Reticulum](https://reticulum.network/) stack, and long-range [Wi-Fi HaLow](https://en.wikipedia.org/wiki/IEEE_802.11ah) (802.11ah). The same self-sovereignty thread as my governance work — but for the physical comms layer.
-- **Warhammer 40,000** — deep in the lore via the *Horus Heresy* novels, plus painting and tabletop. Always up to connect with others into it (Victoria-local or online).
 
 ## 🧠 I'm interested in
 - AI governance, privacy, and data protection for small organizations
